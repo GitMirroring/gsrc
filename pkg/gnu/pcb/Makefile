@@ -18,7 +18,7 @@
 NAME = PCB
 GARNAME = pcb
 #GARVERSION = 20110918
-GARVERSION = 4.0.0
+GARVERSION = 4.3.0
 #HOME_URL = http://www.gnu.org/software/pcb/
 HOME_URL =	http://pcb.geda-project.org/
 #	https://launchpad.net/pcb/

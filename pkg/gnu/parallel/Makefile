@@ -22,7 +22,7 @@
 
 NAME = parallel
 GARNAME = parallel
-GARVERSION = 20261022
+GARVERSION = 20261122
 HOME_URL = http://www.gnu.org/software/parallel/
 DESCRIPTION = Build and execute command lines in parallel
 define BLURB
@@ -51,9 +51,9 @@ WORKOBJ = $(WORKSRC)
 # CITE =    Tange, Ole (2026, August 22). GNU Parallel 20260822 ("Ceuta"). Zenodo. https://doi.org/10.5281/zenodo.22180990
 # get rid of single quotes
 #CITE =    Tange, Ole. (2026, September 22). GNU Parallel 20260922 ("Parton"). Zenodo. https://doi.org/10.5281/zenodo.22904078
+#CITE =    Tange, Ole (2026, October 22). GNU Parallel 20261022 ("Lycée"). Zenodo. https://doi.org/10.5281/zenodo.23745544
 
-
-CITE =    Tange, Ole (2026, October 22). GNU Parallel 20261022 ("Lycée"). Zenodo. https://doi.org/10.5281/zenodo.23745544
+CITE =    Tange, Ole (2026, November 22). GNU Parallel 20261122 ("Riemann"). Zenodo. https://doi.org/10.5281/zenodo.24480927
 
 
 LICENSE = GNU GPL 3 or later

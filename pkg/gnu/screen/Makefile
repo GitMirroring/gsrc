@@ -22,7 +22,7 @@
 
 NAME = screen
 GARNAME = screen
-GARVERSION = 5.0.2
+GARVERSION = 5.0.3
 HOME_URL = http://www.gnu.org/software/screen/
 DESCRIPTION = Full-screen window manager providing multiple terminals
 define BLURB
@@ -44,8 +44,6 @@ SIGFILES = $(DISTNAME).tar.gz.sig
 
 BUILDDEPS =
 LIBDEPS =
-
-WORKOBJ = $(WORKSRC)
 ######################################################################
 
 include ../../../gar/gar.lib/autotools.mk
