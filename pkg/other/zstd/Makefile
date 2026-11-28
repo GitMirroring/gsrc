@@ -21,7 +21,7 @@
 
 NAME = zstd
 GARNAME = zstd
-GARVERSION = 1.5.7
+GARVERSION = 1.6.0
 HOME_URL =  https://github.com/facebook/zstd
 DESCRIPTION = zstd is free general-purpose data compression
 define BLURB
@@ -70,10 +70,6 @@ install-me:
 
 
 post-install:  install-me
-	@echo ------------------ remove quirk
-	@echo ------------------ remove quirk
-	@echo ------------------ remove quirk
-	@echo ------------------ remove quirk
 	@echo ------------------ remove quirk
 	@echo ------------------ remove quirk
 	@echo cd $(packagedir) &&  rm  -rf packages
