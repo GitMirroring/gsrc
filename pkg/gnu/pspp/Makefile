@@ -23,7 +23,7 @@
 
 NAME = PSPP
 GARNAME = pspp
-GARVERSION = 2.1.3
+GARVERSION = 2.1.4
 HOME_URL = http://www.gnu.org/software/pspp/
 DESCRIPTION = PSPP Statistical analysis
 define BLURB

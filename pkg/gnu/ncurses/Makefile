@@ -22,7 +22,7 @@
 
 NAME = ncurses
 GARNAME = ncurses
-GARVERSION = 6.6-20261121
+GARVERSION = 6.6-20261128
 GARVERSIONMAJOR = 6.6
 
 HOME_URL = http://www.gnu.org/software/ncurses/
@@ -64,5 +64,3 @@ include config.mk
 
 CONFIGURE_ARGS  += --with-versioned-syms --enable-pc-files   --with-shared --with-normal    --enable-widec
 # includes static lib, i.e. "--with-normal"
-
-

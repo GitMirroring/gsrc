@@ -21,7 +21,7 @@
 
 NAME = LibreDWG
 GARNAME = libredwg
-GARVERSION = 0.14
+GARVERSION = 0.15
 HOME_URL = http://www.gnu.org/software/libredwg/
 DESCRIPTION =  3d CAD dwg format library
 define BLURB

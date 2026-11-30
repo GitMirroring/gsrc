@@ -18,7 +18,7 @@
 
 NAME = which
 GARNAME = which
-GARVERSION = 2.25
+GARVERSION = 2.26
 HOME_URL = http://www.gnu.org/software/which
 DESCRIPTION = Find full path of shell commands
 define BLURB
