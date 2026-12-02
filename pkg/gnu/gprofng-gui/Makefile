@@ -1,4 +1,4 @@
-# Copyright ©2023-2025 Carl Hansen <carlhansen@gnu.org>
+# Copyright ©2023-2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -21,7 +21,7 @@
 
 NAME = gprofng-gui
 GARNAME = gprofng-gui
-GARVERSION = 2.2
+GARVERSION = 2.3
 HOME_URL = http://www.gnu.org/software/
 DESCRIPTION = gprofng-gui  a gui for gprofng
 define BLURB

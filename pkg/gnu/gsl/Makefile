@@ -22,7 +22,7 @@
 
 NAME = The GNU Scientific Library
 GARNAME = gsl
-GARVERSION =  2.8
+GARVERSION =  2.9
 HOME_URL = http://www.gnu.org/software/gsl/
 DESCRIPTION = Numerical library for C and C++
 define BLURB

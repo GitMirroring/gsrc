@@ -25,7 +25,7 @@
 
 NAME = GNUstep libs-xcode
 GARNAME = gnustep-libs-xcode
-GARVERSION = 0_5_0
+GARVERSION = 0_6_0
 HOME_URL = http://www.gnustep.org/
 DESCRIPTION = GNUstep library to allow building Xcode projects
 define BLURB
@@ -53,18 +53,13 @@ LIBDEPS =
 include ../../../gar/gar.lib/gnustep.mk
 include config.mk
 
-#fetch: fetch-git
-#
-#pre-extract: fetch
-#	mkdir -p $(WORKSRC)
-#	cp -a $(GITSRC)/* $(WORKSRC)
-#
-#post-install:
-#	make -C $(WORKOBJ)/Documentation/ install
-#	$(MAKECOOKIE)
-#
-#
-#check: build
-#	cd $(WORKOBJ) && $(MAKE) check
-# 
+
+post-build: 
+	cd $(WORKSRC)/Applications/ycode && $(MAKE)
+	cd $(WORKSRC)/Documentation && $(MAKE)
+
+
+post-install: 
+	$(MAKE) -C $(WORKOBJ)/Documentation/ install
+	$(MAKECOOKIE)
 

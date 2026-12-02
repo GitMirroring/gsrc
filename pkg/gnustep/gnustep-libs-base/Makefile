@@ -35,7 +35,7 @@ define BLURB
 endef
 
 
-#   Other external libraries that you might need to install include:
+#   Other external libraries that you might need to install:
 #
 #   * ffi (HIGHLY RECOMMENDED)
 #   * icu (HIGHLY RECOMMENDED)

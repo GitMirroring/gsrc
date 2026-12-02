@@ -21,7 +21,7 @@
 
 NAME = unifont
 GARNAME = unifont
-GARVERSION = 18.0.01
+GARVERSION = 18.0.02
 HOME_URL = http://unifoundry.com
 #HOME_URL = http://www.gnu.org/software/unifont/
 DESCRIPTION = Large bitmap font covering Unicode_s Basic Multilingual Plane
