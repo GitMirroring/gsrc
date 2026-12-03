@@ -21,9 +21,9 @@
 
 NAME =  GNU G-Golf
 GARNAME = g-golf
-GARVERSION = master 
+GARVERSION = master
 HOME_URL =   https://www.gnu.org/software/g-golf
-DESCRIPTION = GNU G-Golf is Guile Object Library For GNOME 
+DESCRIPTION = GNU G-Golf is Guile Object Library For GNOME
 define BLURB
 G-Golf is a Guile Object Library for GNOME.  G-Golf low level API
 comprises a binding to (most of) the GObject Introspection and (some of)
@@ -44,7 +44,7 @@ GITSRC =   $(DOWNLOADDIRGIT)/$(GARNAME)
 GIT_PATH = $(MASTER_SITES)/$(MASTER_SUBDIR)/$(GARNAME).git
 GIT_REVISION = master
 WORKSRC =  $(WORKDIR)/$(GARNAME)-$(GIT_REVISION)
-WORKOBJ =  $(WORKDIR)/$(GARNAME)-$(GIT_REVISION)-build
+WORKOBJ =  $(WORKSRC)-build
 
 BUILDDEPS =
 LIBDEPS =
@@ -54,7 +54,6 @@ LIBDEPS =
 
 include ../../../gar/gar.lib/autotools.mk
 include config.mk
-include ../../../gar/varb.mk
 
 
 fetch: fetch-git
@@ -71,4 +70,4 @@ pre-configure:  post-fetch
 	cd $(WORKSRC) && sh -x ./autogen.sh
 	@echo done pre-configure  autogen.sh
 
-
+FIXME = "does not compile right"

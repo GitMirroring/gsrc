@@ -16,7 +16,7 @@
 # You should have received a copy of the GNU General Public License
 # along with GSRC.  If not, see <http://www.gnu.org/licenses/>.
 
-NAME =  libzrtpcpp 
+NAME =  libzrtpcpp
 GARNAME =   libzrtpcpp
 GARVERSION = 2.3.4
 HOME_URL = http://www.gnu.org/software/ccrtp
@@ -26,7 +26,7 @@ Library that adds ZRTP support to the GNU ccRTP stack. Phil Zimmermann
 developed ZRTP to allow ad-hoc, easy to use key negotiation to setup SRTP
 (Secure Real-time Transport Protocol) sessions. GNU ZRTP works together
 with GNU ccRTP (1.5.0 or later) and provides a ZRTP implementation that
-can be directly embedded into client and server applications.  
+can be directly embedded into client and server applications.
 endef
 
 ######################################################################
@@ -39,9 +39,8 @@ SIGFILES = $(DISTNAME).tar.gz.sig
 WORKOBJ = $(WORKSRC)-build/
 
 CONFIGURE_SCRIPTS = $(WORKSRC)/CMakeLists.txt
-#CONFIGURE_SCRIPTS = 
 
-BUILDDEPS =  
+BUILDDEPS =
 LIBDEPS = #libgcrypt ccrtp openssl
 ######################################################################
 
@@ -60,3 +59,5 @@ BUILD_ARGS = CFLAGS="-std=c89"
 #CMAKE_CONFIGURE_ARGS =	-DCMAKE_INSTALL_PREFIX=$(prefix) \
 #			-DSYSCONFDIR=$(sysconfdir)  $(CONFIGURE_OPTS)
 #
+# kludge for now
+CMAKE_CONFIGURE_ARGS += -DCMAKE_POLICY_VERSION_MINIMUM=3.5

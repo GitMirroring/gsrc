@@ -20,7 +20,7 @@
 #
 # Send bug reports and comments about GSRC problems to bug-gsrc@gnu.org
 
-NAME = GNUstep CoreBase
+NAME = GNUstep libs CoreBase
 GARNAME = gnustep-libs-corebase
 GARVERSION = 0.1.1git
 HOME_URL = http://www.gnustep.org/

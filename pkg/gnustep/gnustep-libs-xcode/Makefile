@@ -47,7 +47,7 @@ WORKSRC = $(WORKDIR)/libs-xcode-XCode-$(GARVERSION)/
 WORKOBJ  = $(WORKSRC)
 
 BUILDDEPS = gnustep-tools-make gnustep-libs-base
-LIBDEPS = 
+LIBDEPS =
 ######################################################################
 
 include ../../../gar/gar.lib/gnustep.mk
@@ -59,7 +59,8 @@ post-build:
 	cd $(WORKSRC)/Documentation && $(MAKE)
 
 
-post-install: 
-	$(MAKE) -C $(WORKOBJ)/Documentation/ install
+pre-install:
+	@echo Installing  $(prefix)/GNUstep/Documentation
+	$(MAKE) -C $(WORKSRC)/Documentation/ install  DESTDIR=$(packageDESTDIR)
 	$(MAKECOOKIE)
 

@@ -24,8 +24,8 @@ GARVERSION = 4.7.0
 HOME_URL = http://www.gnu.org/software/
 DESCRIPTION = ZRTPCPP library for ZRTP protocol
 define BLURB
-A library that adds ZRTP support to the GNU ccRTP stack and serves as 
-library for other RTP stacks (PJSIP, GStreamer). 
+A library that adds ZRTP support to the GNU ccRTP stack and serves as
+library for other RTP stacks (PJSIP, GStreamer).
 endef
 
 ######################################################################

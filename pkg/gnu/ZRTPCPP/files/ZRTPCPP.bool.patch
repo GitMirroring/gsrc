@@ -1,6 +1,6 @@
 diff -x config.log -x config.status -ru tmp/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom.h work/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom.h
 --- tmp/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom.h	2020-02-01 10:04:00.000000000 -0800
-+++ work/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom.h	2024-03-07 22:16:58.605786768 -0800
++++ work/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom.h	2026-12-03 08:17:18.831034045 -0800
 @@ -24,6 +24,7 @@
   * @{
   */
@@ -9,10 +9,21 @@ diff -x config.log -x config.status -ru tmp/ZRTPCPP-4.7.0/cryptcommon/ZrtpRandom
  #include <string.h>
  #if !(defined(_WIN32) || defined(_WIN64))
  #include <unistd.h>
-@@ -82,4 +83,4 @@
+@@ -82,4 +84,4 @@
  }
  #endif
  
 -#endif /* ZRTPRANDOM */
 \ No newline at end of file
 +#endif /* ZRTPRANDOM */
+diff -x config.log -x config.status -ru tmp/ZRTPCPP-4.7.0/zrtp/EmojiBase32.cpp work/ZRTPCPP-4.7.0/zrtp/EmojiBase32.cpp
+--- tmp/ZRTPCPP-4.7.0/zrtp/EmojiBase32.cpp	2020-02-01 10:04:00.000000000 -0800
++++ work/ZRTPCPP-4.7.0/zrtp/EmojiBase32.cpp	2026-12-03 08:18:14.900496203 -0800
+@@ -4,6 +4,7 @@
+ #include <iostream>
+ // stdlib.h required for Android NDK builds, not included within the above includes
+ #include <cstdlib>
++#include <cstdint>
+ 
+ #include <libzrtpcpp/EmojiBase32.h>
+ 

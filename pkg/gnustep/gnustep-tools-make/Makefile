@@ -53,13 +53,14 @@ BUILDDEPS =
 LIBDEPS =
 CONFIGURE_SCRIPTS = forgsrc
 BUILD_SCRIPTS = nothing
+INSTALL_SCRITPS = stuff
 ######################################################################
 
 include ../../../gar/gar.lib/autotools.mk
 include ../../../gar/gar.lib/info.mk
 include config.mk
 
-.PHONY:  configure-forgsrc build-nothing 
+.PHONY:  configure-forgsrc build-nothing install-stuff
 
 fetch: fetch-git
 
@@ -75,7 +76,7 @@ build-nothing:
 	@echo Nothing to compile, just do "make install"
 
 # separate installation steps for the Doc
-post-install:
+install-stuff:
 	@echo Installing  $(prefix)/GNUstep/Documentation
 	$(MAKE) -C $(WORKSRC)/Documentation/ install  DESTDIR=$(packageDESTDIR)
 	$(MAKE) sysinstall-packagevars
@@ -85,6 +86,6 @@ post-install:
 		else echo "not erasing packageDESTDIR $(packageDESTDIDR) for now, something strange."; \
 	fi ;
 
-# install is messed . do mpae install twixe
+# install is messed . do "make -k install" twice
 # to be fixed FIXME
 

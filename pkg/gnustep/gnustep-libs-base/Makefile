@@ -82,9 +82,9 @@ pre-extract: fetch-git
 	mkdir -p $(WORKSRC)
 	cp -a $(GITSRC)/*  $(WORKSRC)
 
-post-install:
-	@echo installing Documentation
-	make -C $(WORKOBJ)/Documentation/ install
+pre-install:
+	@echo Installing  $(prefix)/GNUstep/Documentation
+	$(MAKE) -C $(WORKSRC)/Documentation/ install  DESTDIR=$(packageDESTDIR)
 	$(MAKECOOKIE)
 
 check: build
