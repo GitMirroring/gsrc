@@ -22,8 +22,8 @@
 
 NAME =    mesa
 GARNAME = mesa
-GARVERSION = 26.2.7
-GVER = 26.2
+GARVERSION = 26.3.1
+GVER = 26.3
 HOME_URL = http://www.mesa3d.org/
 DESCRIPTION = Mesa, 3D graphics, OpenGL 4.5 implementation and more
 define BLURB
@@ -45,8 +45,7 @@ BUILDDEPS = libffi
 LIBDEPS =
 ######################################################################
 # this is annoying:
-SOMEVERSION = c8bb568978cc2bcafc958ee771d43822d6ff3116
-
+SOMEVERSION = f367ac0da225a372220e4b1bbf66558afa4b6a1f
 SRC = mesa-$(GVER)-$(SOMEVERSION)
 WORKSRC = $(WORKDIR)/$(SRC)
 WORKOBJ = $(WORKSRC)-build
