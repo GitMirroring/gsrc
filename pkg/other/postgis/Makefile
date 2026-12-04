@@ -20,7 +20,7 @@
 
 NAME =    postgis
 GARNAME = postgis
-GARVERSION = 3.7.0rc1
+GARVERSION = 3.7.0
 HOME_URL = http://osgeo.org/
 DESCRIPTION =  Geospatial Data in postgresql
 define BLURB
@@ -42,4 +42,4 @@ include ../../../gar/gar.lib/autotools.mk
 include config.mk
 
 # unexplained glitch, for now
-CONFIGURE_ARGS = --without-raster
+#CONFIGURE_ARGS = --without-raster

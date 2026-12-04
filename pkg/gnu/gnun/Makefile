@@ -23,7 +23,7 @@
 
 NAME = GNUnited Nations
 GARNAME = gnun
-GARVERSION = 1.6
+GARVERSION = 1.7
 HOME_URL = http://www.gnu.org/software/gnun/
 DESCRIPTION = Build system for www.gnu.org translations
 define BLURB

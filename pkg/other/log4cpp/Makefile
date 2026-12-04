@@ -21,13 +21,20 @@ GARVERSION = 1.1.6
 HOME_URL =	https://sourceforge.net/projects/log4cpp/
 DESCRIPTION = logging tools and library for C++
 define BLURB
+Log4cpp is library of C++ classes for flexible logging to files,
+syslog, IDSA and other destinations. It is modeled after the
+Log4j (http://jakarta.apache.org/log4j) Java library, staying as close
+to their API as is reasonable.
 endef
 
 ######################################################################
 #https://sourceforge.net/projects/log4cpp/files/log4cpp-1.1.x%20%28new%29/log4cpp-1.1/log4cpp-1.1.3.tar.gz/download
+#https://sourceforge.net/projects/log4cpp/files/REL_1.1.6_Mar_12_2026/log4cpp-1.1.6.tar.gz/download
 
-MASTER_SITES =  https://downloads.sourceforge.net/
-MASTER_SUBDIR = sourceforge/$(GARNAME)/
+#MASTER_SITES =  https://downloads.sourceforge.net/
+#MASTER_SUBDIR = sourceforge/$(GARNAME)/
+MASTER_SITES = https://sourceforge.net/
+MASTER_SUBDIR =  projects/log4cpp/files/REL_1.1.6_Mar_12_2026/
 DISTFILES = $(DISTNAME).tar.gz
 
 SIGFILES =
@@ -39,9 +46,12 @@ WORKSRC = $(WORKDIR)/$(GARNAME)
 ######################################################################
 
 include ../../../gar/gar.lib/autotools.mk
-include ../../../gar/diag.mk
 include config.mk
 
-pre-stow: prepare-install
-	ls -lRa $(packageprefix)
+CONFIGURE_ARGS = --prefix=$(prefix)  DESTDIR=$(packageDESTDIR)
 
+
+pre-install:
+	mkdir -p $(packageprefix)
+	ls -lRa $(packageprefix)
+	cd $(WORKOBJ)/doc &&  $(MAKE) install DESTDIR=$(packageDESTDIR)

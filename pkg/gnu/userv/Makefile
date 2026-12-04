@@ -46,21 +46,21 @@ PATCHFILES = userv-1.2.3.patch
 include ../../../gar/gar.lib/autotools.mk
 include config.mk
 
+CONFIGURE_ARGS += DESTDIR=$(packageDESTDIR)
+
 # maybe be root, to be fixed.....
 # set in config.mk
 BUILD_ENV += INSTALL_USER=$(INSTALL_USER) INSTALL_GROUP=$(INSTALL_GROUP)
 INSTALL_ENV += INSTALL_USER=$(INSTALL_USER) INSTALL_GROUP=$(INSTALL_GROUP)
 
 # This nameing is suboptimal;
-#WORKSRC = $(WORKDIR)/userv
- WORKOBJ = $(WORKDIR)/userv-$(GARVERSION)-build
-
+WORKSRC = $(WORKDIR)/userv
+WORKOBJ = $(WORKDIR)/userv-$(GARVERSION)-build
 #WORKOBJ = $(WORKSRC) It really is, through soft link
-
 # pointless, but the source of the problem....
+# source code tar does not have version number.
 #post-fetch:
 #	cd $(DOWNLOADDIR) && ln -f userv.tar.gz userv-$(GARVERSION).tar.gz
-
 # kludge
 post-extract:
 	@echo extra link so script works
@@ -68,6 +68,10 @@ post-extract:
 	cd $(WORKDIR) && ln -s userv userv-$(GARVERSION)
 	cd $(WORKDIR) && rm -rf userv-$(GARVERSION)-build
 	cd $(WORKDIR) && ln -s userv userv-$(GARVERSION)-build
+
+pre-install:
+	mkdir -p $(packageprefix)
+	@echo need to install as root
 
 
 # install, be root...

@@ -51,9 +51,10 @@ include ../../../gar/gar.lib/gnustep.mk
 include config.mk
 
 install-it: build
-	@echo INSTALLATIN needs fixing,....
+	@echo INSTALLATION needs fixing,....
+	@echo mkdir -p $(packageprefix)
 	mkdir -p $(packageprefix)
-	cd $(WORKSRC)/CoreGTK && $(MAKE) install
+	cd $(WORKSRC)/CoreGTK && $(MAKE) install  DESTDIR=$(packageprefix)
 	@echo --------------------------------------------------------------
 	@echo --------------------------------------------------------------
 	@echo --------------------------------------------------------------
