@@ -20,7 +20,7 @@
 
 NAME =    evince
 GARNAME = evince
-GARVERSION = 49.alpha.1
+GARVERSION = 49.alpha.2
 # 48.4
 HOME_URL = https://wiki.gnome.org/Apps/Evince
 DESCRIPTION = View multipage documents, ps pdf dvi djvu etc
@@ -45,7 +45,7 @@ SIGFILES =
 # apt install libpoppler-glib-dev libpoppler-glib-doc  libnautilus-extension-dev
 BUILDDEPS =
 LIBDEPS =
-PATCHFILES = evince.49.alpha.1.patch
+#PATCHFILES = evince.49.alpha.1.patch
 
 
 ######################################################################

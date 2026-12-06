@@ -20,7 +20,7 @@
 
 NAME =    libdex
 GARNAME = libdex
-GARVERSION = 1.2.alpha
+GARVERSION = 1.3.alpha
 HOME_URL = http://www.gnome.org/
 DESCRIPTION =  libdex, concurrent code
 define BLURB

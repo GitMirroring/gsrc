@@ -44,6 +44,5 @@ LIBDEPS =
 ######################################################################
 
 include ../../../gar/gar.lib/mesonninja.mk
-include ../../../gar/varb.mk
 include config.mk
 

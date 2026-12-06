@@ -53,8 +53,8 @@ include ../../../gar/gar.lib/cmake.mk
 include config.mk
 
 
-CMAKE_CONFIGURE_ARGS = -DSDSL_BUILD_TESTS=0
+CMAKE_CONFIGURE_ARGS = -DSDSL_BUILD_TESTS=0  -DINSTALL_PREFIX=$(prefix)
 # avoids external packages
 
-
+# FIXME install
 

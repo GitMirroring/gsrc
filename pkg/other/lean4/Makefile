@@ -65,3 +65,4 @@ include config.mk
 CMAKE_CONFIGURE_ARGS += --preset="release" -B . -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_INSTALL_PREFIX=$(prefix) -DINSTALL_PREFIX=$(prefix)
 CMAKE_INSTALL_PREFIX = $(prefix)
 
+#  installs "LICENSE" , should be moved

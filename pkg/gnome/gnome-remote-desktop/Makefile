@@ -21,7 +21,7 @@
 
 NAME =    gnome-remote-desktop
 GARNAME = gnome-remote-desktop
-GARVERSION = 51.0
+GARVERSION = 51.1
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = gnome-remote-desktop
 define BLURB

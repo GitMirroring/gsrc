@@ -19,7 +19,7 @@
 
 NAME =    gnome-user-docs
 GARNAME = gnome-user-docs
-GARVERSION = 51.0
+GARVERSION = 51.2
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = User and system administration help
 define BLURB
