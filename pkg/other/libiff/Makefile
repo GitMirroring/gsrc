@@ -24,9 +24,13 @@ NAME =    libiff
 GARNAME = libiff
 GARVERSION =  master
 HOME_URL = https://github.com/svanderburg/libiff
-DESCRIPTION =  Interchange file format 
+DESCRIPTION =  Interchange file format
 define BLURB
-Interchange file format. Party like it s 1985.
+Interchange file format. Party like it s 1985.  libiff is a portable,
+extensible parser library implemented in ANSI C, for EA-IFF 85: Electronic
+Arts Interchange File Format (IFF). Features: Reading IFF files.
+Programmatically creating IFF files.  Retrieving IFF file contents.
+Writing IFF files.  IFF conformance checking.
 endef
 LICENSE = MIT
 
@@ -39,10 +43,8 @@ GIT_PATH = $(MASTER_SITES)/$(MASTER_SUBDIR)/$(GARNAME).git
 GIT_REVISION = master
 GITSRC =   $(DOWNLOADDIRGIT)/$(GARNAME)
 
-#DISTFILES =   $(DISTNAME).tar.gz  
-#SIGFILES =     
 
-BUILDDEPS =  
+BUILDDEPS = 
 LIBDEPS =
 
 ######################################################################

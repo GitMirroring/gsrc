@@ -54,4 +54,6 @@ CONFIGURE_ARGS = --prefix=$(prefix)  DESTDIR=$(packageDESTDIR)
 pre-install:
 	mkdir -p $(packageprefix)
 	ls -lRa $(packageprefix)
-	cd $(WORKOBJ)/doc &&  $(MAKE) install DESTDIR=$(packageDESTDIR)
+	$(INSTALL_DOCS)  $(WORKOBJ)/doc/html/*
+	$(INSTALL_MAN)  $(WORKOBJ)/doc/man/man3/*
+

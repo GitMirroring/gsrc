@@ -20,7 +20,7 @@
 
 NAME =  Jami, formerly "Ring"
 GARNAME = jami
-GARVERSION = 20260917.0
+GARVERSION = 20261110.0
 HOME_URL = https://jami.net
 DESCRIPTION = A privacy-respecting communication program for video, voice, text, data
 define BLURB

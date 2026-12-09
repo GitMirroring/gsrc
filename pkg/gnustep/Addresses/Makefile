@@ -1,4 +1,4 @@
-# Copyright © 2015,2025 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2015,2025-2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC.
 #
@@ -17,7 +17,7 @@
 
 NAME = Addresses
 GARNAME = Addresses
-GARVERSION = 0.5.0
+GARVERSION = 0.5.1
 HOME_URL = http://www.non-gnu.org/gap/addresses/
 DESCRIPTION = GNUstep GUI Address book
 define BLURB

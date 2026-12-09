@@ -41,6 +41,6 @@ LIBDEPS =
 include ../../../gar/gar.lib/autotools.mk
 include config.mk
 
-BUILD_ARGS = CXXFLAGS="-Wno-template-body -std=c++11"
+BUILD_ARGS = CXXFLAGS="-Wno-template-body -std=c++17"  CFLAGS=-std=gnu17
 ## FIXME not working
 
