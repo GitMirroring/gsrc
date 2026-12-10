@@ -56,7 +56,6 @@ LIBDEPS =
 
 include ../../../gar/gar.lib/cmake.mk
 include config.mk
-include ../../../gar/varb.mk
 
 .PHONY: install-me pre-fetch build-t install-me
 

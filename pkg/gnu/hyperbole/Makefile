@@ -20,9 +20,9 @@
 #
 # Send bug reports and comments about GSRC problems to bug-gsrc@gnu.org
 
-NAME = Hyperbole
+NAME = hyperbole
 GARNAME = hyperbole
-GARVERSION = 9.3.3
+GARVERSION = 9.3.4
 HOME_URL = http://www.gnu.org/software/hyperbole/
 DESCRIPTION = Emacs hypertext system via customizable buttons
 define BLURB

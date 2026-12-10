@@ -22,7 +22,7 @@
 
 NAME =    geary
 GARNAME = geary
-GARVERSION = 46.0
+GARVERSION = 51.0
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = Send, receive, read email
 define BLURB
