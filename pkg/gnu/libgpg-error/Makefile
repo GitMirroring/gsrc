@@ -21,7 +21,7 @@
 
 NAME = libgpg-error
 GARNAME = libgpg-error
-GARVERSION = 1.61
+GARVERSION = 1.62
 HOME_URL = http://gnupg.org/software/libgpg-error
 DESCRIPTION = A library that defines common error values for GnuPG
 define BLURB

@@ -45,7 +45,7 @@ LIBDEPS =
 
 USE_AUTORECONF = yes
 
-WORKOBJ = $(WORKSRC)
+#WORKOBJ = $(WORKSRC)
 ######################################################################
 
 include ../../../gar/gar.lib/autotools.mk
@@ -58,8 +58,7 @@ pre-fetch:
 	$(MAKECOOKIE)
 
 fetch:  fetch-git
-
-pre-extract: fetch
 	cp -a $(GITSRC)/*  $(WORKSRC)
+
 
 

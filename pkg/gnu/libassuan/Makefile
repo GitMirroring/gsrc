@@ -23,7 +23,7 @@
 NAME = libassuan
 GARNAME = libassuan
 GARVERSION = 3.0.2
-HOME_URL = http://www.gnupg.org/related_software/libassuan/index.en.html/
+HOME_URL = http://www.gnupg.org/related_software/libassuan
 DESCRIPTION = A library implementing the Assuan IPC protocol
 define BLURB
 endef

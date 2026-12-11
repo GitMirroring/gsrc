@@ -1,4 +1,4 @@
-# Copyright © 2016, 2019, 2022, 2024 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2016, 2019, 2022, 2024,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -20,8 +20,8 @@
 
 NAME =    seahorse
 GARNAME = seahorse
-GARVERSION = 47.0.1
-HOME_URL = http://www.gnome.org/
+GARVERSION = 52.alpha
+HOME_URL = http://wiki.gnome.org/Apps/Seahorse
 DESCRIPTION = Seahorse is a graphical interface for managing and using encryption keys.
 define BLURB
 endef

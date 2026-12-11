@@ -22,9 +22,9 @@
 
 NAME = Libksba
 GARNAME = libksba
-GARVERSION = 1.9.1
+GARVERSION = 1.9.2
 HOME_URL = http://www.gnupg.org/related_software/libksba/index.en.html
-DESCRIPTION = A library for working with X.509 certificates and CMS  data
+DESCRIPTION = A library for working with X.509 certificates and CMS data
 define BLURB
 endef
 
@@ -36,8 +36,8 @@ DISTFILES = $(DISTNAME).tar.bz2
 SIGFILES = $(DISTNAME).tar.bz2.sig
 INFO_FILES = ksba.info
 
-BUILDDEPS =
-LIBDEPS = libgpg-error
+BUILDDEPS = libgpg-error
+LIBDEPS =
 
 ######################################################################
 
