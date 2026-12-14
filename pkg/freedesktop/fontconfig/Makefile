@@ -22,7 +22,7 @@
 
 NAME =    fontconfig
 GARNAME = fontconfig
-GARVERSION = 2.18.3
+GARVERSION = 2.18.4
 HOME_URL = https://www.freedesktop.org/wiki/Software/fontconfig/
 	# or fontconfig.org
 DESCRIPTION = Library for configuring and customizing font access.

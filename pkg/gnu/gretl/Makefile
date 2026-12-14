@@ -1,5 +1,5 @@
 # Copyright © 2013 Brandon Invergo <brandon@invergo.net>
-# Copyright © 2023,2025 Carl Hansen
+# Copyright © 2023,2025-2026 Carl Hansen
 #
 # This file is part of GSRC.
 #
@@ -18,7 +18,7 @@
 
 NAME = gretl
 GARNAME = gretl
-GARVERSION = 2024d
+GARVERSION = 2026d
 HOME_URL = http://www.gnu.org/software/gretl/
 DESCRIPTION = Statistical analysis of economic data (econometrics)
 define BLURB
@@ -47,6 +47,5 @@ LIBDEPS =
 include ../../../gar/gar.lib/autotools.mk
 include config.mk
 
-CONFIGURE_ARGS += --enable-gtk3 --with-readline --with-mpfr
-BUILD_ARGS = CFLAGS="-std=c99 -Wno-incompatible-pointer-types"
+# needed? CONFIGURE_ARGS += --enable-gtk3 --with-readline --with-mpfr
 

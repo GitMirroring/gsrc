@@ -22,7 +22,7 @@
 
 NAME = ddrescue
 GARNAME = ddrescue
-GARVERSION = 1.30
+GARVERSION = 1.31-rc1
 HOME_URL = http://www.gnu.org/software/ddrescue/ddrescue.html/
 DESCRIPTION = Data recovery utility
 define BLURB
@@ -38,7 +38,8 @@ endef
 MASTER_SITES = $(MASTER_GNU)
 MASTER_SUBDIR = $(GARNAME)/
 DISTFILES = $(DISTNAME).tar.lz
-SIGFILES = $(DISTNAME).tar.lz.sig
+SIGFILES =
+#$(DISTNAME).tar.lz.sig
 
 BUILDDEPS =
 USE_TESTS = 1

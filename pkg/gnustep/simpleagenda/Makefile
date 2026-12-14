@@ -18,7 +18,7 @@
 
 NAME = SimpleAgenda
 GARNAME = simpleagenda
-GARVERSION = 0.48
+GARVERSION = 0.51
 HOME_URL = https://github.com/poroussel/simpleagenda
 DESCRIPTION = SimpleAgenda calendar and events
 define BLURB

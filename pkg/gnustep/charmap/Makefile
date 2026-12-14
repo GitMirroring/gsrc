@@ -34,7 +34,7 @@ DISTFILES = $(DISTNAME).tar.gz
 SIGFILES =
 CONFIGURE_SCRIPTS =
 
-BUILDDEPS =  libs-back
+BUILDDEPS =  gnustep-libs-back
 LIBDEPS =
 WORKSRC = $(WORKDIR)/charmap-0.3
 WORKOBJ = $(WORKSRC)

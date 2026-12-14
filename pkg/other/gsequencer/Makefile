@@ -21,8 +21,8 @@
 
 NAME = gsequencer
 GARNAME = gsequencer
-GARVERSION = 9.4.8
-SUBDIR = 9.4.x
+GARVERSION = 9.6.1
+SUBDIR = 9.6.x
 HOME_URL = http://www.nongnu.org/gsequencer/
 DESCRIPTION = Audio processing, editing, sequencer.
 define BLURB

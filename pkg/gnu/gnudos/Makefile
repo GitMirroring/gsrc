@@ -48,3 +48,4 @@ include ../../../gar/gar.lib/autotools.mk
 #include ../../../gar/gar.lib/info.mk
 include config.mk
 
+BUILD_ARGS = CFLAGS="--std=c99 -Wno-implicit-function-declaration"

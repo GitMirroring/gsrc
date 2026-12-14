@@ -1,4 +1,5 @@
 # Copyright © 2013 Brandon Invergo <brandon@invergo.net>
+# Copyright © 2026 Carl Hansen
 #
 # This file is part of GSRC.
 #
@@ -17,7 +18,7 @@
 
 NAME = lsh
 GARNAME = lsh
-GARVERSION = 2.1
+GARVERSION = 3.0_snapshot_20261212
 HOME_URL = http://www.gnu.org/software/lsh/
 DESCRIPTION = GNU implementation of the Secure Shell (ssh) protocols
 define BLURB
@@ -29,20 +30,27 @@ as tools for manipulating key files.
 endef
 
 ######################################################################
-
-MASTER_SITES = $(MASTER_GNU)
-MASTER_SUBDIR = $(GARNAME)/
-DISTFILES = $(DISTNAME).tar.gz
-SIGFILES = $(DISTNAME).tar.gz.sig
+# https://git.lysator.liu.se/lsh/lsh/-/archive/lsh_3.0_snapshot_20261212/lsh-lsh_3.0_snapshot_20261212.tar.bz2?ref_type=tags
+git.lysator.liu.se/lsh/lsh/-/archive/lsh_3.0_snapshot_20261212/lsh-lsh_3.0_snapshot_20261212.tar.bz2?ref_type=tags
+#MASTER_SITES = $(MASTER_GNU)
+#MASTER_SUBDIR = $(GARNAME)/
+MASTER_SITES = https://git.lysator.liu.se/
+MASTER_SUBDIR = lsh/lsh/-/archive/lsh_3.0_snapshot_20261212/
+DISTFILES = lsh-lsh_3.0_snapshot_20261212.tar.bz2
+SIGFILES =
+#$(DISTNAME).tar.gz.sig
 
 BUILDDEPS = nettle liboop
-LIBDEPS = 
+LIBDEPS =
 
+WORKSRC = $(WORKDIR)/lsh-lsh_3.0_snapshot_20261212
+WORKOBJ = $(WORKSRC)-build
+USE_AUTORECONF = yes
 ######################################################################
 
 include ../../../gar/gar.lib/autotools.mk
 include ../../../gar/gar.lib/info.mk
 include config.mk
 
-BUILD_ARGS = CFLAGS="-std=c99 -Wno-incompatible-pointer-types -Wno-int-conversion -Wno-implicit-function-declaration"
+# BUILD_ARGS = CFLAGS="-std=c99 -Wno-incompatible-pointer-types -Wno-int-conversion -Wno-implicit-function-declaration"
 

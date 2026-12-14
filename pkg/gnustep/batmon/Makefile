@@ -1,4 +1,4 @@
-# Copyright © 2015 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2015,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC.
 #
@@ -17,7 +17,7 @@
 
 NAME = batmon
 GARNAME = batmon
-GARVERSION = 0.8
+GARVERSION = 1.0
 HOME_URL = http://www.non-gnu.org/gap/batmon
 DESCRIPTION = Laptop battery monitor
 define BLURB

@@ -36,6 +36,9 @@ endef
 
 ######################################################################
 #	https://git.savannah.gnu.org/git/gnuzilla.git
+
+# git clone --depth=1 git://git.git.savannah.gnu.org/gnuzilla.git
+
 MASTER_SITES = https://git.savannah.gnu.org
 MASTER_SUBDIR = git
 GIT_PATH = $(MASTER_SITES)/$(MASTER_SUBDIR)/gnuzilla.git

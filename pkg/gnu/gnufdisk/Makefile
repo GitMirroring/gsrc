@@ -16,8 +16,7 @@
 #
 # You should have received a copy of the GNU General Public License
 # along with GSRC.  If not, see <http://www.gnu.org/licenses/>.
-#
-#
+
 # Send bug reports and comments about GSRC problems to bug-gsrc@gnu.org
 
 NAME = GNUfdisk
@@ -39,11 +38,16 @@ DISTFILES = $(DISTNAME).tar.gz
 SIGFILES = $(DISTNAME).tar.gz.sig
 PATCHFILES = $(DISTNAME)-add-info-dir-entry.diff
 
-BUILDDEPS = guile  
-LIBDEPS = # gettext libtool ncurses e2fsprogs parted
+BUILDDEPS = guile
+# gettext libtool ncurses e2fsprogs parted
+LIBDEPS =
 ######################################################################
-
 include ../../../gar/gar.lib/autotools.mk
 include ../../../gar/gar.lib/info.mk
 include config.mk
+
+#CONFIGURE_ARGS = "-I$(WORKSRC)/common"
+# not good enough; FIXME
+BUILD_ARGS = CFLAGS="--std=c99 -I$(WORKSRC)/common/include"
+
 

@@ -1,5 +1,4 @@
-
-# Copyright © 2016, 2017 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2016, 2017, 2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 #
@@ -20,11 +19,10 @@
 
 NAME =    frogr
 GARNAME = frogr
-GARVERSION = 1.8.1
+GARVERSION = 1.9
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = Flickr Remote Organizer for GNOME
 define BLURB
-
 endef
 
 ######################################################################

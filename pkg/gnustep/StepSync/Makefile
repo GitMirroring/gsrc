@@ -1,4 +1,4 @@
-# Copyright © 2015, 2017, 2018 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2015, 2017, 2018, 2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC.
 #
@@ -20,16 +20,16 @@
 
 NAME = StepSync
 GARNAME = StepSync
-GARVERSION =  1.0
+GARVERSION =  1.1
 HOME_URL = http://www.non-gnu.org/gap/graphos/
-DESCRIPTION = StepSync, a directory resyncer and backup 
+DESCRIPTION = StepSync, a directory resyncer and backup
 define BLURB
 StepSync allows keeping two folders synchronized, it can be thus used as
 a back-up utility.  StepSync manages two trees, starting from a folder
 as root and recursing in them.  StepSync determines which files were
 added or removed or changed; then it allows, distinctly, to insert new
 files, to update or delete. It allows also to apply changes from target
-to source.  
+to source.
 endef
 
 ######################################################################

@@ -1,4 +1,4 @@
-# Copyright © 2015,2017 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2015,2017,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -21,7 +21,7 @@
 
 NAME = PDFKit
 GARNAME = PDFKit
-GARVERSION = 1.2.0
+GARVERSION = 1.2.1
 HOME_URL = http://www.non-gnu.org/gap/
 DESCRIPTION =  GNUstep pdf libs framework, wrap xpdf
 define BLURB
@@ -34,12 +34,8 @@ MASTER_SUBDIR = gap/
 DISTFILES = $(DISTNAME).tar.gz
 SIGFILES =
 
-
-
 BUILDDEPS =
 LIBDEPS =
-
 ######################################################################
-
 include ../../../gar/gar.lib/gnustep.mk
 include config.mk

@@ -30,9 +30,9 @@ MASTER_SUBDIR = libs/
 DISTFILES = $(DISTNAME).tar.gz
 SIGFILES = $(DISTNAME).tar.gz.sig
 
-BUILDDEPS = libs-base 
+BUILDDEPS = gnustep-libs-base
 #net-snmp
-LIBDEPS = 
+LIBDEPS =
 
 WORKOBJ = $(WORKSRC)
 

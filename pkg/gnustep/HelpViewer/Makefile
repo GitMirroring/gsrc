@@ -1,4 +1,4 @@
-# Copyright © 2021 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2021,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -21,7 +21,7 @@
 
 NAME = HelpViewer
 GARNAME = HelpViewer
-GARVERSION = 0.4
+GARVERSION = 0.5
 HOME_URL = http://www.non-gnu.org/gap/
 DESCRIPTION =  views help files in gnustep apps
 define BLURB

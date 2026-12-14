@@ -1,4 +1,4 @@
-# Copyright ©2018, 2019, 2020, 2021, 2022 Carl Hansen <carlhansen@gnu.org>
+# Copyright ©2018, 2019, 2020, 2021, 2022, 2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -20,9 +20,9 @@
 
 NAME =    guile-json
 GARNAME = guile-json
-GARVERSION = 4.7.3
+GARVERSION = 4.8.0
 HOME_URL =  http://savannah.nongnu.org/projects/guile-json
-DESCRIPTION = guile scheme JSON module 
+DESCRIPTION = guile scheme JSON module
 define BLURB
 guile-json is a JSON module in Guile for parsing and building
 JSON documents.  Strictly complies to http://json.org specification.
@@ -30,9 +30,11 @@ Build JSON documents programmatically via macros.  Unicode support
 for strings.  Allows JSON pretty printing.
 endef
 
+
 ######################################################################
 #http://download.savannah.gnu.org/releases/guile-json/guile-json-3.5.0.tar.gz  
-MASTER_SITES = $(MASTER_SAVANNAH_NONGNU_RELEASES)/
+#https://download.savannah.nongnu.org/releases/guile-json/guile-json-4.8.0.tar.gz
+MASTER_SITES = $(MASTER_SAVANNAH_NONGNU_RELEASES)
 MASTER_SUBDIR = $(GARNAME)/
 DISTFILES = $(DISTNAME).tar.gz 
 SIGFILES  = $(DISTNAME).tar.gz.sig
@@ -43,7 +45,7 @@ LIBDEPS =
 
 ######################################################################
 
-include ../../../gar/gar.lib/auto.mk
+include ../../../gar/gar.lib/autotools.mk
 #include ../../../gar/gar.lib/info.mk
 include config.mk
 

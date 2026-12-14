@@ -1,4 +1,4 @@
-# Copyright © 2016-2022,2024 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2016-2022,2024,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -16,9 +16,7 @@
 # You should have received a copy of the GNU General Public License
 # along with GSRC.  If not, see <http://www.gnu.org/licenses/>.
 
-
 # Send bug reports and comments about GSRC problems to bug-gsrc@gnu.org
-
 
 NAME =    libevdev
 GARNAME = libevdev
@@ -35,8 +33,9 @@ MASTER_SUBDIR = software/$(GARNAME)/
 DISTFILES = $(DISTNAME).tar.xz
 SIGFILES  = $(DISTNAME).tar.xz.sig
 
-BUILDDEPS = 
-LIBDEPS = #  libudev libwacom mtdev
+BUILDDEPS =
+#  libudev libwacom mtdev
+LIBDEPS =
 
 ######################################################################
 
