@@ -40,9 +40,8 @@ endef
 #HINT: working C++ compiler to compile gcc....
 
 ######################################################################
-# https://gcc.gnu.org/pub/gcc/snapshots/16-20250831/gcc-16-20250831.tar.xz
-
 # https://gcc.gnu.org/pub/gcc/snapshots/16.1.0-RC-20260424/gcc-16.1.0-RC-20260424.tar.xz
+# https://gcc.gnu.org/pub/gcc/snapshots/16-20261212/gcc-16-20261212.tar.xz
 MASTER_SITES = https://gcc.gnu.org/
 MASTER_SUBDIR = pub/gcc/snapshots/$(GARVERSION)/
 #MASTER_SITES = $(MASTER_GNU)

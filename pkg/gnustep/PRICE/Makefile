@@ -14,17 +14,17 @@
 # You should have received a copy of the GNU General Public License
 # along with GSRC.  If not, see <http://www.gnu.org/licenses/>.
 
-NAME = price
+NAME = PRICE
 GARNAME = PRICE
 GARVERSION = 1.3.0
 HOME_URL = http://price.sourceforge.net/
 	# see also http://www.gnustep.org/softwareindex
 	# http://sourceforge.net/projects/price/
-	#
 DESCRIPTION = Precision Raster Image Convolution Engine
 define BLURB
-PRICE is a high quality image viewing, filtering and enhancement application 
-for GNUstep and suchlike.
+Precision Raster Image Convolution Engine
+PRICE is a high quality image viewing, filtering and enhancement
+application for GNUstep and suchlike.
 endef
 
 ######################################################################
@@ -32,17 +32,11 @@ endef
 MASTER_SITES = $(MASTER_SOURCEFORGE)
 MASTER_SUBDIR = $(NAME)/files/$(GARVERSION)/
 DISTFILES = $(DISTNAME).tar.gz
-CONFIGURE_SCRIPTS =
-
 SIGFILES =
-#PATCHFILES = $(DISTNAME)
-#INFO_FILES = $(GARNAME).info
-
 
 BUILDDEPS =
 LIBDEPS =
-
+CONFIGURE_SCRIPTS =
 ######################################################################
-
 include ../../../gar/gar.lib/gnustep.mk
 include config.mk

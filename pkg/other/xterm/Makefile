@@ -21,7 +21,7 @@
 
 NAME = xterm
 GARNAME = xterm
-GARVERSION = 412
+GARVERSION = 414
 
 HOME_URL = https://invisible-island.net/xterm
 DESCRIPTION = famous terminal for X displays

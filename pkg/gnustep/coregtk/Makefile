@@ -51,26 +51,21 @@ include ../../../gar/gar.lib/gnustep.mk
 include config.mk
 
 install-it: build
-	@echo INSTALLATION needs fixing,....
 	@echo mkdir -p $(packageprefix)
 	mkdir -p $(packageprefix)
-	cd $(WORKSRC)/CoreGTK && $(MAKE) install  DESTDIR=$(packageprefix)
+	mkdir -p $(packageDESTDIR)
+	cd $(WORKSRC)/CoreGTK && $(MAKE) install  DESTDIR=$(packageDESTDIR)
+
+
+post-install:
 	@echo --------------------------------------------------------------
 	@echo --------------------------------------------------------------
 	@echo --------------------------------------------------------------
-	@echo installation is as you wish, could be better
-	@echo --------------------------------------------------------------
-	@echo Grab appropiate files and add to your project.
-	@echo A library might be created in the future.
-	@echo
 	@echo There is an example executable created,  work/coregtk*/src/coregtk_test
+	@echo --------------------------------------------------------------
+	@echo --------------------------------------------------------------
+	@echo --------------------------------------------------------------
 	@echo
-	@echo --------------------------------------------------------------
-	@echo --------------------------------------------------------------
-	@echo --------------------------------------------------------------
-	@echo FIXME installation of .h files. ------------------------------
-	@echo --------------------------------------------------------------
-	@echo --------------------------------------------------------------
 	$(MAKECOOKIE)
 
 

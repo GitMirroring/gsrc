@@ -27,6 +27,7 @@ index.  Thus, it allows the user to, for example, find all the uses of
 a particular function in a large programming project.  In addition to
 handling textual tokens, it can also handle numeric constants and the
 contents of character strings.
+Programs are: aid defid eid fid fnid gid lid mkid xtokid
 endef
 
 ######################################################################

@@ -29,13 +29,16 @@ endef
 MASTER_SITES = $(MASTER_SAVANNAH_RELEASES)/
 MASTER_SUBDIR = gap/
 DISTFILES = $(DISTNAME).tar.gz
-SIGFILES = 
+SIGFILES =
 
 BUILDDEPS =
 LIBDEPS =
-CONFIGURE_SCRIPTS=
+CONFIGURE_SCRIPTS =
+WORKOBJ = $(WORKSRC)
 
 ######################################################################
 
 include ../../../gar/gar.lib/gnustep.mk
 include config.mk
+
+BUILD_ARGS = CFLAGS="-std=c99 -Wno-implicit-function-declaration"
