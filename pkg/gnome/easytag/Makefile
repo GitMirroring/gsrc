@@ -1,4 +1,3 @@
-
 # Copyright © 2016 Carl Hansen carlhansen@gnu.org
 #
 # This file is part of GSRC, the GNU Source Release Collection.
@@ -24,7 +23,6 @@ GARVERSION =  2.4.3
 HOME_URL = https://wiki.gnome.org/Apps/EasyTAG
 DESCRIPTION = View and edit tags for MP3, MP2, MP4/AAC, FLAC, Ogg Speex, Ogg Opus, Ogg Vorbis,...
 define BLURB
-
 endef
 
 ######################################################################
@@ -44,6 +42,6 @@ LIBDEPS =
 
 ######################################################################
 
-include ../../../gar/gar.lib/auto.mk
+include ../../../gar/gar.lib/autotools.mk
 include config.mk
 

@@ -1,5 +1,5 @@
 # Copyright © 2013, 2015, 2016, 2017 Brandon Invergo <brandon@invergo.net>
-# Copyright ©2017, 2018, 2019, 2021-2025 Carl Hansen <carlhansen@gnu.org>
+# Copyright ©2017, 2018, 2019, 2021-2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -21,7 +21,7 @@
 
 NAME =    gtksourceview
 GARNAME = gtksourceview
-GARVERSION = 5.22.0
+GARVERSION = 5.22.1
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = Source code editing widget
 define BLURB

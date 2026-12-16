@@ -1,4 +1,4 @@
-# Copyright © 2016, 2019, 2021,2022,2024-2025 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2016, 2019, 2021,2022,2024-2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC, the GNU Source Release Collection.
 # http://www.gnu.org/software/gsrc
@@ -22,7 +22,7 @@
 
 NAME =    libffi
 GARNAME = libffi
-GARVERSION = 3.5.0
+GARVERSION = 3.8.3
 HOME_URL = https://sourceware.org/libffi
 DESCRIPTION = A Portable Foreign Function Interface Library 
 define BLURB

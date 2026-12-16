@@ -20,7 +20,7 @@
 
 NAME =    libsoup
 GARNAME = libsoup
-GARVERSION = 3.8.1
+GARVERSION = 3.8.2
 HOME_URL = http://www.gnome.org/
 DESCRIPTION = HTTP client/server library for GNOME
 define BLURB

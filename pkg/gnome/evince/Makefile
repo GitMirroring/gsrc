@@ -20,7 +20,7 @@
 
 NAME =    evince
 GARNAME = evince
-GARVERSION = 49.alpha.2
+GARVERSION = 49.alpha.3
 # 48.4
 HOME_URL = https://wiki.gnome.org/Apps/Evince
 DESCRIPTION = View multipage documents, ps pdf dvi djvu etc
