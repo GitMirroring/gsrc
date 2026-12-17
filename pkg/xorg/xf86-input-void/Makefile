@@ -1,4 +1,4 @@
-# Copyright © 2022 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2022,2926 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC.
 #
@@ -20,7 +20,7 @@
 
 NAME =    xf86-input-void
 GARNAME = xf86-input-void
-GARVERSION = 1.4.2
+GARVERSION = 1.4.3
 HOME_URL = http://xorg.freedesktop.org
 DESCRIPTION = ati video driver
 define BLURB

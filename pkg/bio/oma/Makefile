@@ -17,9 +17,9 @@
 
 NAME = OMA
 GARNAME = oma
-GARVERSION = 2.7.0
+GARVERSION = 2.8.0
 HOME_URL = http://omabrowser.org/standalone
-DESCRIPTION = Large-scale orthology inference
+DESCRIPTION = OMA Large-scale orthology inference
 define BLURB
 OMA is a program for inferring orthologs between genomes.
 endef

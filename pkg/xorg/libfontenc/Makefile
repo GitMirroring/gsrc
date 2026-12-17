@@ -22,7 +22,7 @@
 
 NAME =    libfontenc
 GARNAME = libfontenc
-GARVERSION = 1.1.9
+GARVERSION = 1.1.10
 HOME_URL = https://xorg.freedesktop.org
 DESCRIPTION = libfontenc
 define BLURB

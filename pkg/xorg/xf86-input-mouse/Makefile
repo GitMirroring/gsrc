@@ -1,4 +1,4 @@
-# Copyright © 2025 Carl Hansen <carlhansen@gnu.org>
+# Copyright © 2025,2026 Carl Hansen <carlhansen@gnu.org>
 #
 # This file is part of GSRC.
 #
@@ -20,7 +20,7 @@
 
 NAME =    xf86-input-mouse
 GARNAME = xf86-input-mouse
-GARVERSION = 2.0.0
+GARVERSION = 2.0.1
 HOME_URL = http://www.x.org
 DESCRIPTION = input mouse driver for non-linux systems
 define BLURB

@@ -21,7 +21,7 @@
 
 NAME =    libXfont2
 GARNAME = libXfont2
-GARVERSION = 2.0.9
+GARVERSION = 2.0.10
 HOME_URL = http://xorg.freedesktop.org
 DESCRIPTION = libXfont2 library
 define BLURB

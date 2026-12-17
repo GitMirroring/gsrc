@@ -22,7 +22,7 @@
 
 NAME =    libpciaccess
 GARNAME = libpciaccess
-GARVERSION = 0.19
+GARVERSION = 0.19.1
 HOME_URL = https://xorg.freedesktop.org
 DESCRIPTION = libpciaccess
 define BLURB
