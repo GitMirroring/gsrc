@@ -23,7 +23,7 @@
 
 NAME =    gst-python
 GARNAME = gst-python
-GARVERSION = 1.28.9
+GARVERSION = 1.28.10
 HOME_URL = http://gstreamer.freedesktop.org
 DESCRIPTION = gstreamer python bindings
 define BLURB
