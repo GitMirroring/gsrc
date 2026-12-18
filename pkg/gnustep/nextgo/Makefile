@@ -26,10 +26,11 @@ endef
 
 ######################################################################
 # http://savannah.nongnu.org/download/gap/NeXTGo-3.0.tar.gz
-MASTER_SITES = https://savannah.nongnu.org/
-MASTER_SUBDIR = download/gap/
+# https://download.savannah.gnu.org/releases/gap/NeXTGo-3.0.tar.gz
+MASTER_SITES = https://download.savannah.gnu.org/
+MASTER_SUBDIR = releases/gap/
 DISTFILES = $(DISTNAME).tar.gz
-SIGFILES = $(DISTNAME).tar.gz.sig
+SIGFILES =  $(DISTNAME).tar.gz.sig
 
 BUILDDEPS =
 LIBDEPS =
@@ -40,5 +41,6 @@ WORKOBJ = $(WORKSRC)
 include ../../../gar/gar.lib/gnustep.mk
 include config.mk
 
-#BUILD_ARGS = GNUSTEP_SYSTEM_ROOT=$(prefix)
+# BUILD_ARGS = GNUSTEP_SYSTEM_ROOT=$(prefix)
+
 
